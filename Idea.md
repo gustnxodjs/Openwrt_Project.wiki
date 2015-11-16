@@ -12,6 +12,7 @@ http://lxr.free-electrons.com/
 tcp_send_ack()
 http://lxr.free-electrons.com/source/net/ipv4/tcp_output.c#L3338 
 
+http://www.campsmur.cat/files/mac80211_intro.pdf 
 
 
 박달:
