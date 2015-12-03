@@ -14,6 +14,7 @@ http://lxr.free-electrons.com/source/net/ipv4/tcp_output.c#L3338
 
 http://www.campsmur.cat/files/mac80211_intro.pdf 
 
+http://lxr.free-electrons.com/source/include/linux/skbuff.h?v=3.13
 
 박달:
 Links:
